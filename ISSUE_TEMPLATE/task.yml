@@ -1,0 +1,39 @@
+name: Scoped task
+description: A well-defined piece of work, ready for a contributor (maintainers)
+labels: [good first issue]
+body:
+  - type: textarea
+    id: goal
+    attributes:
+      label: Goal
+      description: One or two sentences on what changes and why
+    validations:
+      required: true
+  - type: textarea
+    id: pointers
+    attributes:
+      label: Where to look
+      description: Files, functions or docs the contributor should start with
+    validations:
+      required: true
+  - type: textarea
+    id: done
+    attributes:
+      label: Done when
+      description: A short checklist a reviewer can verify
+      placeholder: |
+        - [ ] behavior described above works
+        - [ ] tests added
+        - [ ] lint, typecheck, test and build pass
+    validations:
+      required: true
+  - type: dropdown
+    id: size
+    attributes:
+      label: Size
+      options:
+        - Small, about an hour
+        - Medium, a few hours
+        - Large, a day or more
+    validations:
+      required: true
