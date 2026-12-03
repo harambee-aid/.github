@@ -60,6 +60,12 @@ Use `feat`, `fix`, `docs`, `test`, `refactor` or `chore`.
 You may use them, but you own the result. Submit only code you understand and have run.
 Untested or unexplained generated code will be closed.
 
+## Code of conduct
+
+Everyone who takes part follows the
+[Code of Conduct](https://github.com/harambee-aid/.github/blob/main/CODE_OF_CONDUCT.md).
+Be kind, assume good intent, and remember that the people behind the data are real.
+
 ## Reporting security problems
 
 Do not open a public issue. Use the repository's private vulnerability reporting
