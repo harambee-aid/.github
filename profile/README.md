@@ -46,9 +46,10 @@ a full round against the mock SDP, with sample registrations, in a few minutes.
 
 ## Status
 
-Version 0.1.0 of the three packages is on npm. The whole flow works against the SDP's
-own rules and a mock SDP, but it has not run in a live program yet, so treat it as a
-pre-release.
+Version 0.1.1 of the three packages is on npm. The whole flow has run end to end against
+a real SDP 7.1.0 on testnet, staging disbursements up to `READY`, and against a mock SDP.
+It has not run in a live program yet, and a real KoboToolbox form is still to be tried, so
+treat it as a pre-release.
 
 Contributions are welcome. Start with issues labeled
 [good first issue](https://github.com/search?q=org%3Aharambee-aid+label%3A%22good+first+issue%22+is%3Aopen&type=issues)
