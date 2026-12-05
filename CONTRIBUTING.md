@@ -66,6 +66,10 @@ Everyone who takes part follows the
 [Code of Conduct](https://github.com/harambee-aid/.github/blob/main/CODE_OF_CONDUCT.md).
 Be kind, assume good intent, and remember that the people behind the data are real.
 
+## Contributing and safety
+
+Pull requests touching `.github/`, `.vscode/`, lockfiles, package scripts, or binaries need a maintainer's review. The safety check blocks risky changes for review; passing it does not replace reading the changes.
+
 ## Reporting security problems
 
 Do not open a public issue. Use the repository's private vulnerability reporting
